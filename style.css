@@ -9,6 +9,7 @@ a:hover{color:var(--red)}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,18px)}
 h1,h2,h3,.hand{font-family:"Patrick Hand","Comic Sans MS",cursive;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
 h1{font-size:clamp(42px,7vw,72px)}
+.ban img{width:100%;height:auto;display:block;border:1.5px solid var(--line);border-radius:6px}
 h2{font-size:clamp(30px,4.2vw,44px);margin:0 0 18px}
 h3{font-size:27px;margin:0 0 6px}
 p{margin:0 0 14px;max-width:68ch}
